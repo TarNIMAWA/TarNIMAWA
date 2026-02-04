@@ -4,13 +4,11 @@
 
 现阶段网名：`TarNIMAWA`
 
-远古网名：`NIHAO`、`WaterNMGT`（考古...
-
 MBTI：`ENFP`
 
-本大人的身份：`越南SwiftWings科技有限公司CEO`
+常驻北京｜华籍华人
 
-目前所在地：未知
+清北所在国家居民
 
 ## Q&A
 
@@ -26,6 +24,4 @@ A：`新年快乐！`
 
 [大绿书](https://www.xiaohongshu.com/explore)
 
-好了就这样听音乐去了（被打
-
-bye～
+_车到山前必有路，船到桥头自然直_
