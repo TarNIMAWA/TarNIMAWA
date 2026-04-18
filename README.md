@@ -20,7 +20,7 @@ A：`新年快乐！`
 
 其他平台账号：
 
-[小破站](https://space.bilibili.com/3494377007614540?spm_id_from=333.788.0.0)
+[小破站](https://space.bilibili.com/3494377007614540)
 
 [大绿书](https://www.xiaohongshu.com/explore)
 
